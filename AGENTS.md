@@ -11,6 +11,8 @@
 | `terms/` | 용어 항목 — 마크다운 + 예제 컴포넌트 | CC BY-SA 4.0 |
 | `web/` | 뷰어 — 목록·검색·라이브 예제 | MIT |
 
+두 디렉터리는 아직 저장소에 없다. 첫 항목이나 뷰어를 추가할 때 만든다.
+
 ## 용어 항목 작성
 
 `terms/<category>/<name>.md` 와 `terms/<category>/<name>.example.tsx` 한 쌍이다.
